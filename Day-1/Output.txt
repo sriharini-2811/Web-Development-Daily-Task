@@ -1,0 +1,2 @@
+Shop sells products
+Customer buys products
