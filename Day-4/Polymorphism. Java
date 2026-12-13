@@ -1,0 +1,36 @@
+class ITSector
+{
+    void hire(int a, int b)
+    {
+        int c = a - b;
+
+        System.out.println("Total people: " + a);
+        System.out.println("Selected people: " + b);
+        System.out.println("Rejected people: " + c);
+    }
+
+    void hire(double a, double b)
+    {
+        double c = a - b;
+
+        System.out.println("Total people: " + a);
+        System.out.println("Selected people: " + b);
+        System.out.println("Rejected people: " + c);
+    }
+
+    public static void main(String[] args)
+    {
+        Main.main(args);
+    }
+}
+
+public class Main
+{
+    public static void main(String[] args)
+    {
+        ITSector obj = new ITSector();
+
+        obj.hire(10000, 2000);
+        obj.hire(10000.0, 2000.0);
+    }
+}
